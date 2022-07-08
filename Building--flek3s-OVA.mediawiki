@@ -3,13 +3,9 @@
 * Power on the VM, booting from the ISO
 * Open the console and sign in as root (there should be no password)
 * Run the command 'setup-alpine' and use the following parameters:
-
- ** Enable DHCP
-
- ** Set hostname to flek3s
-
- ** Install to sda as sys
-
+** Enable DHCP
+** Set hostname to flek3s
+** Install to sda as sys
 * Reboot the VM and detach the ISO 
 * Sign in as root
 * edit /etc/apk/repositories and uncomment the community line
