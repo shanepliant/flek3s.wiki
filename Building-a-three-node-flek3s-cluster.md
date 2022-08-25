@@ -1,6 +1,6 @@
-Quick Start Guide for deploying a Three Node flek3s Kubernetes Cluster 
+Quick Start Guide for Deploying a Three Node flek3s Kubernetes Cluster 
 
-0. Deploy three copies of the flek3s OVA onto your virtual infrastructure.
+0. Deploy three copies of the flek3s OVA onto your virtual infrastructure. [VMware OVA deployment guide](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.vm_admin.doc/GUID-17BEDA21-43F6-41F4-8FB2-E01D275FE9B4.html)
 
 Power on the VMs. Each one will require the following initial setup process:
 
